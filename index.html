@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rock paper scissors!!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>rock paper scissors</h1>
+        <p class="tagline">best of 5 wins. no cheating.</p>
+
+        <div class="scoreboard">
+            <div class="score-box">
+                <span class="score-label">you</span>
+                <span class="score-num" id="playerScore">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">tied</span>
+                <span class="score-num tied" id="drawScore">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">robot</span>
+                <span class="score-num" id="computerScore">0</span>
+            </div>
+        </div>
+
+        <div class="battlefield">
+            <div class="fighter" id="playerChoice">🤚</div>
+            <span class="vs">vs</span>
+            <div class="fighter" id="computerChoice">💾</div>
+        </div>
+
+        <div class="message-box" id="resultMsg">pick your weapon!</div>
+
+        <div class="weapons">
+            <button class="weapon-btn" data-move="rock">
+                <span class="weapon-icon">🪨</span>
+                <span class="weapon-name">rock</span>
+            </button>
+            <button class="weapon-btn" data-move="paper">
+                <span class="weapon-icon">🧻</span>
+                <span class="weapon-name">paper</span>
+            </button>
+            <button class="weapon-btn" data-move="scissors">
+                <span class="weapon-icon">✂️</span>
+                <span class="weapon-name">scissors</span>
+            </button>
+        </div>
+
+        <button class="reset-btn" id="resetBtn">🔄 start over</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

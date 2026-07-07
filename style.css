@@ -1,0 +1,239 @@
+/* hey! this is the stylesheet for rock paper scissors.
+   not the prettiest css ever but it works 🤷 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #fef9ef;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 32px;
+    padding: 36px 32px;
+    max-width: 460px;
+    width: 100%;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border: 2px solid #f0e6d3;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2.2rem;
+    color: #2d2a24;
+    letter-spacing: -0.02em;
+    margin-bottom: 2px;
+    text-transform: lowercase;
+}
+
+.tagline {
+    font-size: 0.85rem;
+    color: #b8a99a;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+/* ---- SCOREBOARD ---- */
+
+.scoreboard {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.score-box {
+    flex: 1;
+    background: #faf5ed;
+    border-radius: 16px;
+    padding: 12px 8px;
+    border: 2px solid #f0e6d3;
+}
+
+.score-label {
+    display: block;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #b8a99a;
+    font-weight: 700;
+}
+
+.score-num {
+    display: block;
+    font-family: 'Fredoka One', cursive;
+    font-size: 2rem;
+    color: #2d2a24;
+    margin-top: 2px;
+}
+
+.score-num.tied {
+    color: #c4a882;
+}
+
+/* ---- BATTLEFIELD ---- */
+
+.battlefield {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding: 20px 16px;
+    background: #faf5ed;
+    border-radius: 20px;
+    border: 2px dashed #e6d9c8;
+    min-height: 110px;
+}
+
+.fighter {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.4rem;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #e6d9c8;
+    transition: all 0.25s;
+}
+
+.fighter.winner {
+    border-color: #5cb85c;
+    background: #f0faf0;
+    transform: scale(1.12);
+}
+
+.fighter.loser {
+    border-color: #e0876a;
+    background: #fdf0ed;
+    opacity: 0.6;
+}
+
+.vs {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1rem;
+    color: #d4c5b3;
+}
+
+/* ---- MESSAGE ---- */
+
+.message-box {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2d2a24;
+    min-height: 2.4em;
+    padding: 10px;
+    margin-bottom: 20px;
+    background: #fdfcf9;
+    border-radius: 12px;
+    border: 2px solid #f0e6d3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.message-box.win {
+    color: #3a9d3a;
+    border-color: #b5dfb5;
+    background: #f4fcf4;
+}
+
+.message-box.lose {
+    color: #c95a3a;
+    border-color: #f0cabb;
+    background: #fcf4f0;
+}
+
+.message-box.tie {
+    color: #b8944a;
+    border-color: #f0e0b8;
+    background: #fcf8f0;
+}
+
+/* ---- WEAPONS ---- */
+
+.weapons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.weapon-btn {
+    flex: 1;
+    padding: 14px 6px;
+    border-radius: 16px;
+    border: 2px solid #e6d9c8;
+    background: white;
+    cursor: pointer;
+    transition: all 0.15s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.weapon-btn:hover {
+    border-color: #f0b27a;
+    background: #fefcf8;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(240, 178, 122, 0.2);
+}
+
+.weapon-btn:active {
+    transform: scale(0.93);
+}
+
+.weapon-btn:disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.weapon-icon {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.weapon-name {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    color: #b8a99a;
+}
+
+/* ---- RESET ---- */
+
+.reset-btn {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 10px 24px;
+    border-radius: 12px;
+    border: 2px solid #f0e6d3;
+    background: #faf5ed;
+    color: #b8a99a;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.reset-btn:hover {
+    border-color: #e0876a;
+    color: #c95a3a;
+    background: #fdf0ed;
+}
+
+.reset-btn:active {
+    transform: scale(0.95);
+}
