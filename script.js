@@ -1,7 +1,3 @@
-// rock paper scissors game
-// player vs computer, first to 5 wins
-// @cosc-hackweek2026
-
 const EMOJIS = {
     rock: '🪨',
     paper: '🧻',
